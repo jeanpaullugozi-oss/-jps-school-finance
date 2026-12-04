@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123c68"><meta name="description" content="JPS SCHOOL FINANCE - Gestion financière et recouvrement scolaire">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon.svg">
+<title>JPS SCHOOL FINANCE</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><img src="assets/icon.svg" alt=""><div><b>JPS SCHOOL</b><small>FINANCE</small></div></div>
+    <div class="user-chip"><span class="avatar">J</span><div><b>Administrateur</b><small>Mode local</small></div></div>
+    <nav id="nav">
+      <button class="nav-item active" data-page="dashboard">▦ <span data-fr="Tableau de bord" data-en="Dashboard">Tableau de bord</span></button>
+      <button class="nav-item" data-page="schools">▣ <span data-fr="Établissements" data-en="Schools">Établissements</span></button>
+      <button class="nav-item" data-page="students">♙ <span data-fr="Élèves" data-en="Students">Élèves</span></button>
+      <button class="nav-item" data-page="classes">▤ <span data-fr="Classes" data-en="Classes">Classes</span></button>
+      <button class="nav-item" data-page="fees">◇ <span data-fr="Frais scolaires" data-en="School fees">Frais scolaires</span></button>
+      <button class="nav-item" data-page="payments">＋ <span data-fr="Paiements" data-en="Payments">Paiements</span></button>
+      <button class="nav-item" data-page="debts">◷ <span data-fr="Débiteurs" data-en="Debtors">Débiteurs</span></button>
+      <button class="nav-item" data-page="expenses">↗ <span data-fr="Dépenses" data-en="Expenses">Dépenses</span></button>
+      <button class="nav-item" data-page="staff">♧ <span data-fr="Personnel & agents" data-en="Staff & agents">Personnel & agents</span></button>
+      <button class="nav-item" data-page="reports">▥ <span data-fr="Rapports & audit" data-en="Reports & audit">Rapports & audit</span></button>
+      <button class="nav-item" data-page="settings">⚙ <span data-fr="Paramètres" data-en="Settings">Paramètres</span></button>
+    </nav>
+    <div class="sidebar-foot">Ir Jean-Paul Lugozi<br><small>JPS SCHOOL FINANCE · v1.0</small></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="mobile-menu" id="menuBtn">☰</button><div><div class="eyebrow">GESTION FINANCIÈRE SCOLAIRE</div><h1 id="pageTitle">Tableau de bord</h1></div><div class="top-actions"><span class="online-pill" id="networkState">● Mode local</span><select id="language"><option value="fr">FR</option><option value="en">EN</option></select><button class="icon-btn" id="exportBtn" title="Exporter les données">⇩</button></div></header>
+    <section class="content" id="pageContent"></section>
+    <footer>© 2026 JPS SCHOOL FINANCE · Développé par Ir Jean-Paul Lugozi</footer>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<dialog id="modal"><form method="dialog" id="modalForm"><div class="modal-head"><h2 id="modalTitle">Ajouter</h2><button class="icon-btn" value="cancel">✕</button></div><div id="modalBody"></div><div class="modal-actions"><button class="btn secondary" value="cancel" data-fr="Annuler" data-en="Cancel">Annuler</button><button class="btn primary" id="saveBtn" value="default" data-fr="Enregistrer" data-en="Save">Enregistrer</button></div></form></dialog>
+<script src="app.js"></script>
+</body></html>

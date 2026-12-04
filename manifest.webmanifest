@@ -1,0 +1,17 @@
+{
+  "name": "JPS SCHOOL FINANCE",
+  "short_name": "JPS FINANCE",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#123c68",
+  "description": "Gestion financière et recouvrement scolaire",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
