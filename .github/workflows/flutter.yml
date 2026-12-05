@@ -24,6 +24,9 @@ jobs:
         with:
           channel: stable
 
+      - name: Générer les plateformes Android et Web
+        run: flutter create . --platforms=android,web
+
       - name: Installer les dépendances
         run: flutter pub get
 
