@@ -1,7 +1,7 @@
 
 name: Build JPS SCHOOL FINANCE
 
-on:
+"on":
   workflow_dispatch:
   push:
     branches:
